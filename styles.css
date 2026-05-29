@@ -10,7 +10,7 @@ body {
 
 .header {
     text-transform: uppercase;
-    padding: 32px;
+    padding: 24px 16px;
     background-color: #0a0a23;
     color: #fff;
     text-align: center;
