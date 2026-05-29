@@ -44,6 +44,11 @@ body {
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
 }
 
+.gallery img:focus {
+    outline: 3px solid #fdb347;
+    outline-offset: 4px;
+}
+
 .gallery::after {
     content: '';
     width: 350px;
