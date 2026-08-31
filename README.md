@@ -1,38 +1,42 @@
 # Flexbox Photo Gallery
 
-Galerie de photos de chats construite avec CSS Flexbox — exercice de mise en pratique du cours freeCodeCamp Responsive Web Design.
+Galerie de photos construite avec **CSS Flexbox** dans le parcours **freeCodeCamp — Responsive Web Design**. L'objectif est de pratiquer la mise en page flexible et responsive d'une collection d'images.
 
----
-
-![Statut](https://img.shields.io/badge/Statut-Terminé-brightgreen) ![freeCodeCamp](https://img.shields.io/badge/freeCodeCamp-Responsive%20Web%20Design-0a0a23) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
-
----
-
-## Ce que j'ai appris
-
-**CSS Flexbox**
-- `display: flex` transforme un conteneur en contexte flexbox — ses enfants directs deviennent des *flex items* dont le comportement de mise en page change fondamentalement
-- `flex-wrap: wrap` permet aux éléments de passer à la ligne suivante quand l'espace manque, rendant le layout naturellement responsive
-- `justify-content: center` centre les éléments sur l'axe principal ; combiné à `gap`, il remplace avantageusement les marges manuelles
-- `align-items: center` aligne les éléments sur l'axe transversal — utile quand les hauteurs diffèrent
-
-**Propriété complémentaire**
-- `object-fit: cover` recadre l'image pour remplir son conteneur sans déformation, quel que soit le ratio d'origine
-
----
+![Statut](https://img.shields.io/badge/Statut-Terminé-brightgreen) ![freeCodeCamp](https://img.shields.io/badge/freeCodeCamp-Responsive%20Web%20Design-0A0A23) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
 
 ## Aperçu
 
 ![Capture d'écran du projet](./screenshot.png)
 
----
+## Compétences travaillées
 
-## Démo en ligne
+### CSS Flexbox
 
-🔗 [Voir la démo sur GitHub Pages](https://docaridr.github.io/photo-gallery-freecodecamp/)
+- `display: flex` et organisation des flex items
+- `flex-wrap: wrap` pour créer une mise en page responsive
+- `justify-content` et `align-items` pour gérer les alignements
+- `gap` pour espacer les éléments proprement
 
----
+### Images
+
+- `object-fit: cover` pour remplir les conteneurs sans déformation
+
+## Technologies
+
+- HTML5
+- CSS3
+- CSS Flexbox
+
+## Démo
+
+[Voir la démo sur GitHub Pages](https://docaridr.github.io/photo-gallery-freecodecamp/)
+
+## Statut
+
+**Projet terminé — exercice d'apprentissage freeCodeCamp.**
 
 ## Auteur
 
-**DocariDR** — projet réalisé dans le cadre du parcours **freeCodeCamp Responsive Web Design**
+**Ricardo DOVONOU — DocariDR**
+
+[GitHub](https://github.com/DocariDR) · [LinkedIn](https://www.linkedin.com/in/ricardo-dovonou)
