@@ -1,6 +1,6 @@
 # Flexbox Photo Gallery
 
-Galerie de photos construite avec **CSS Flexbox** dans le parcours **freeCodeCamp — Responsive Web Design**. L'objectif est de pratiquer la mise en page flexible et responsive d'une collection d'images.
+Galerie de photos construite avec **CSS Flexbox** dans le parcours **freeCodeCamp : Responsive Web Design**. L'objectif est de pratiquer la mise en page flexible et responsive d'une collection d'images.
 
 ![Statut](https://img.shields.io/badge/Statut-Terminé-brightgreen) ![freeCodeCamp](https://img.shields.io/badge/freeCodeCamp-Responsive%20Web%20Design-0A0A23) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
 
@@ -33,10 +33,9 @@ Galerie de photos construite avec **CSS Flexbox** dans le parcours **freeCodeCam
 
 ## Statut
 
-**Projet terminé — exercice d'apprentissage freeCodeCamp.**
+**Projet terminé : exercice d'apprentissage freeCodeCamp.**
 
 ## Auteur
+**Ricardo DOVONOU (DocariDR)**
 
-**Ricardo DOVONOU — DocariDR**
-
-[GitHub](https://github.com/DocariDR) · [LinkedIn](https://www.linkedin.com/in/ricardo-dovonou)
+[GitHub](https://github.com/DocariDR) · [LinkedIn](https://www.linkedin.com/in/ricardo-dovonou) · [X.com](https://x.com/DocariDR) · [BlueSky](https://bsky.app/profile/docaridr.bsky.social)
